@@ -1,0 +1,83 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>InnerMindTherapy</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background: #f2f6f9;
+color: #333;
+}
+header {
+background: #4a90e2;
+color: white;
+padding: 20px;
+text-align: center;
+}
+.container {
+max-width: 600px;
+margin: 40px auto;
+background: white;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+input, textarea {
+width: 100%;
+padding: 12px;
+margin: 10px 0;
+border: 1px solid #ccc;
+border-radius: 6px;
+font-size: 16px;
+}
+button {
+width: 100%;
+padding: 15px;
+background: #4a90e2;
+border: none;
+color: white;
+font-size: 18px;
+border-radius: 6px;
+cursor: pointer;
+}
+button:hover {
+background: #3a78c2;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>InnerMindTherapy</h1>
+<p>Find clarity, healing, and mental peace</p>
+</header>
+
+
+<div class="container">
+<h2>Book an Appointment</h2>
+<form action="https://formspree.io/f/mnnwqqoa" method="POST">
+<label>Name</label>
+<input type="text" name="name" required />
+
+
+<label>Email</label>
+<input type="email" name="email" required />
+
+
+<label>Preferred Date</label>
+<input type="date" name="date" required />
+
+
+<label>Your Message</label>
+<textarea name="message" rows="5" placeholder="Describe what you need help with..." required></textarea>
+
+
+<button type="submit">Book Appointment</button>
+</form>
+</div>
+</body>
+</html>
